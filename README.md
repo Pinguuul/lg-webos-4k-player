@@ -8,6 +8,24 @@ A working, experimental workaround for a 2015 LG TV that rejected 4K files in Sm
 
 Free to download, use, modify and redistribute under the [MIT licence](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for separately installed dependencies.
 
+## Întrebări frecvente / FAQ
+
+### Cum pot vedea filme 4K HEVC/H.265 pe un LG UF850?
+
+Pe LG 49UF8507-ZB testat, aplicația LG HTTP Player a redat prin rețeaua locală fișiere 2160p HEVC/H.265 compatibile, cu imagine și sunet, folosind un server MiniDLNA. Instalează aplicația prin Developer Mode și configurează serverul conform instrucțiunilor de mai jos. Alte variante UF850 nu au fost testate, iar compatibilitatea depinde de fișier, inclusiv de profilul video, audio și HDR. Vezi [ce a funcționat](#what-worked) și [ce ai nevoie](#what-you-need).
+
+### De ce nu redă SmartShare un film 4K prin DLNA?
+
+În testele proiectului, același eșantion 2160p HEVC a fost redat de pe USB, dar a eșuat prin SmartShare DLNA. Aplicația folosește o altă cale de redare; nu repară SmartShare și nu adaugă codecuri. Vezi [problema inițială](#the-original-problem).
+
+### How can I watch 4K HEVC/H.265 movies on an LG UF850?
+
+On the tested LG 49UF8507-ZB, LG HTTP Player played compatible 2160p HEVC/H.265 files over the local network with picture and sound using a MiniDLNA server. Install the app through Developer Mode and configure the server as described below. Other UF850 variants have not been tested, and compatibility depends on the file, including its video profile, audio and HDR. See [what worked](#what-worked) and [what you need](#what-you-need).
+
+### Why won't SmartShare play a 4K movie over DLNA?
+
+In this project's tests, the same 2160p HEVC sample played from USB but failed through SmartShare DLNA. The app uses a different playback route; it does not repair SmartShare or add codecs. See [the original problem](#the-original-problem).
+
 ## What worked
 
 On an **LG 49UF8507-ZB**, running **webOS TV 2.2.3-2155 (beehive-biscayne)** and **firmware 04.06.25**, compatible **2160p HEVC/H.265 files played over the local network with picture and sound** using this custom player.
